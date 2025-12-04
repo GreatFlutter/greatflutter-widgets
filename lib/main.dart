@@ -15,6 +15,7 @@ import 'widgets/great_card.dart';
 import 'widgets/great_carousel.dart';
 import 'widgets/great_chip.dart';
 import 'widgets/great_drawer.dart';
+import 'widgets/great_glass_container.dart';
 import 'widgets/great_grid.dart';
 import 'widgets/great_list_tile.dart';
 import 'widgets/great_loading.dart';
@@ -202,6 +203,13 @@ class _WidgetShowcaseState extends State<WidgetShowcase> {
           icon: Icons.list_rounded,
           color: const Color(0xFF0EA5E9),
           page: const GreatListTileDemo(),
+        ),
+        WidgetItem(
+          name: 'Glass Container',
+          description: 'Frosted glass effects',
+          icon: Icons.blur_on_rounded,
+          color: const Color(0xFF06B6D4),
+          page: const GreatGlassContainerDemo(),
         ),
       ],
     ),
